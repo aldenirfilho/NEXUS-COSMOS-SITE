@@ -33,6 +33,12 @@ def verify(base_url, expected):
     for name, digest in expected['fileHashes'].items():
         if name.startswith('/') or '..' in Path(name).parts or '\\' in name:
             raise ValueError('Unsafe public file path')
+        # Pages does not expose this empty build-control marker as a public URL.
+        # Keep checking it in the offline artifact and the exact build manifest.
+        if name == '.nojekyll':
+            if digest != hashlib.sha256(b'').hexdigest():
+                raise ValueError('The .nojekyll build-control marker must be empty')
+            continue
         status, body = fetch(base + quote(name))
         if status != 200 or hashlib.sha256(body).hexdigest() != digest:
             raise ValueError('Published bytes differ: ' + name)
@@ -47,7 +53,8 @@ def verify(base_url, expected):
         raise ValueError('404 recovery links must use the project base URL')
     return {'publicUrl': base, 'sourceCommit': expected['sourceCommit'], 'version': expected['version'],
             'httpVerified': True, 'verifiedFileHashes': checked, 'htmlPages': 12,
-            'custom404Verified': True, 'verifiedAt': datetime.now(timezone.utc).isoformat()}
+            'custom404Verified': True, 'buildControlFilesNotServed': ['.nojekyll'],
+            'verifiedAt': datetime.now(timezone.utc).isoformat()}
 
 
 def main():
