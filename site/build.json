@@ -1,0 +1,33 @@
+{
+  "version": "3.1.0",
+  "contentDate": "2026-09-07",
+  "sourceCommit": "24326aa721766098f73c322de4f6131c87c97a9c",
+  "configuredBaseUrl": "https://aldenirfilho.github.io/NEXUS-COSMOS-SITE",
+  "deploymentVerified": false,
+  "fileHashes": {
+    ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "404.html": "7a6113908212ca60af7ba861df48a1e6ff7de3f207acf9070e95c5986a77ed3e",
+    "assets/logo-nexus-brasil.svg": "ac204963b65492caee1cca6975147e13ffd295aac7f988552a2da21b9d3568dd",
+    "data/indicadores.csv": "f86db1484d0af01e3c1a4a92a18e7dc71cf365520ca4af84ad1db10729a41b45",
+    "data/indicadores.json": "d52acc4f2deab13d650f755274ec4a9a2eed8153200ff9f682ce493896e867fd",
+    "data/propostas.json": "74220fdd666a151586ffed09fbbdc62e64b555c927cb52f7a5742bf44221168e",
+    "data/reviews.json": "df115544d8e0ac9b4f52e1362cc3b0ca7848d17e9ccb6d6dd91dd3db37d9b530",
+    "enhancements.css": "5d5abf049397159d91cd6cb3e6fad07065af5f7021828da6378ca8c4a5e93b43",
+    "enhancements.js": "d257b5b50691a947e444ca4c8aee3c6181d1264537ccc488a668a9047d72c5b2",
+    "evidencias.html": "1024beaea4809cb074fef1444bd0d52ff146e1f137050f8162ac9a771b8dbd28",
+    "idealizadores.html": "23d8fbf291867ae8841cc4d00054472064747544711903bf3d06246bc2193076",
+    "index.html": "9a67f3b3e86ca5bd8972e0d28e51f60854ec2c3af2aefcc8101e83837da9e195",
+    "manifesto.html": "3542b39586ab6210bc61bbdf91a84869f905476003fb49860d8d713a8855c979",
+    "metodologia.html": "09e1161d3d7df0728a0170ebd3a96dee2da935a9f84fbe23362b711790d3be62",
+    "observatorio.html": "18cd680052e95055ce1e4f9213e2643770e1f563bd58718c162708b8059feb0c",
+    "privacidade.html": "8f9384f6b96647e975ebf2b5fa0e3cf6047b0a89a5ca05c172ae10a622dbfdb3",
+    "propostas.html": "f448f4c1493d14fda79b825553fadb1b315085d3bb66388f01a575fb21ffa33b",
+    "robots.txt": "0ea525fb09a15ff80855cae756024e25c5d59d9d83a643e6eab6102ea3c89a6f",
+    "site-manifest.json": "75e3db04a8d56dd383a1da0bf156b2c90678b1325b063aba0d1981a3c9d1c276",
+    "sitemap.xml": "5332ef884335b7c422b70bbcd1ff2515ac2868a25050e546b278e2e256f15015",
+    "styles.css": "8d4bbae2fc1a09d4076900e845bc083734167655598d20697faf251cb0e58332",
+    "termos.html": "ce047ef3a127bc31d16b5a94753f829392bb364086994d544501615f4057548c",
+    "transparencia.html": "c66b74c3a13d23a59ac560d9a2ec508d3ea4e1021ae8c1c2cf898f7ff0b8e150",
+    "versoes.html": "53dee5194bcebbe2582e3267563a4846e9d1e7c44a29506dfb23aeed897e8345"
+  }
+}

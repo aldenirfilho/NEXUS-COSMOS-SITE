@@ -1,0 +1,15 @@
+﻿indicator_id,area,indicator,year,value,unit,population,source_id,snapshot_date
+NB-IND-SAU-001,Saúde,Expectativa de vida ao nascer,2019,76.2,anos,"Brasil, ambos os sexos",IBGE-TABUAS-2024,2026-09-07
+NB-IND-SAU-001,Saúde,Expectativa de vida ao nascer,2020,74.8,anos,"Brasil, ambos os sexos",IBGE-TABUAS-2024,2026-09-07
+NB-IND-SAU-001,Saúde,Expectativa de vida ao nascer,2021,72.8,anos,"Brasil, ambos os sexos",IBGE-TABUAS-2024,2026-09-07
+NB-IND-SAU-001,Saúde,Expectativa de vida ao nascer,2022,75.4,anos,"Brasil, ambos os sexos",IBGE-TABUAS-2024,2026-09-07
+NB-IND-SAU-001,Saúde,Expectativa de vida ao nascer,2023,76.4,anos,"Brasil, ambos os sexos",IBGE-TABUAS-2024,2026-09-07
+NB-IND-SAU-001,Saúde,Expectativa de vida ao nascer,2024,76.6,anos,"Brasil, ambos os sexos",IBGE-TABUAS-2024,2026-09-07
+NB-IND-SAU-002,Saúde,Mortalidade infantil,2019,12.1,por mil nascidos vivos,"Brasil, menores de 1 ano, ambos os sexos",IBGE-TABUAS-2024,2026-09-07
+NB-IND-SAU-002,Saúde,Mortalidade infantil,2020,11.4,por mil nascidos vivos,"Brasil, menores de 1 ano, ambos os sexos",IBGE-TABUAS-2024,2026-09-07
+NB-IND-SAU-002,Saúde,Mortalidade infantil,2021,12.2,por mil nascidos vivos,"Brasil, menores de 1 ano, ambos os sexos",IBGE-TABUAS-2024,2026-09-07
+NB-IND-SAU-002,Saúde,Mortalidade infantil,2022,12.4,por mil nascidos vivos,"Brasil, menores de 1 ano, ambos os sexos",IBGE-TABUAS-2024,2026-09-07
+NB-IND-SAU-002,Saúde,Mortalidade infantil,2023,12.5,por mil nascidos vivos,"Brasil, menores de 1 ano, ambos os sexos",IBGE-TABUAS-2024,2026-09-07
+NB-IND-SAU-002,Saúde,Mortalidade infantil,2024,12.3,por mil nascidos vivos,"Brasil, menores de 1 ano, ambos os sexos",IBGE-TABUAS-2024,2026-09-07
+NB-IND-EDU-001,Educação,Analfabetismo — 15 anos ou mais,2024,5.3,%,"Brasil, pessoas com 15 anos ou mais",IBGE-EDU-2024,2026-09-07
+NB-IND-ECO-001,Economia,Crescimento real do PIB,2024,3.4,% em relação ao ano anterior,Economia brasileira,IBGE-PIB-2024,2026-09-07

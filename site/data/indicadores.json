@@ -1,0 +1,140 @@
+{
+  "version": "1.0.0",
+  "snapshotDate": "2026-09-07",
+  "scope": "Recorte histórico do Brasil, com referência principal em 2024. Não representa os dados mais recentes de todas as séries nem uma conexão em tempo real.",
+  "sources": [
+    {
+      "id": "IBGE-TABUAS-2024",
+      "title": "IBGE — Tábuas de Mortalidade 2024, reproduzidas pela Agência Gov",
+      "publisher": "IBGE / Agência Gov",
+      "publishedAt": "2025-11-28",
+      "accessedAt": "2026-09-07",
+      "url": "https://agenciagov.ebc.com.br/noticias/202511/expectativa-de-vida-chega-a-76-6-anos-em-2024",
+      "originalUrl": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/45275-expectativa-de-vida-chega-a-76-6-anos-em-2024",
+      "accessNote": "Extração do conteúdo indexado da reprodução oficial. A abertura direta da Agência Gov informou indisponibilidade temporária; preservar esta limitação.",
+      "limitation": "Estimativas da edição publicada em novembro de 2025; não combinar automaticamente com outras revisões das projeções."
+    },
+    {
+      "id": "IBGE-EDU-2024",
+      "title": "IBGE Educa — A Educação no Brasil: entre metas e desigualdades",
+      "publisher": "IBGE",
+      "publishedAt": null,
+      "accessedAt": "2026-09-07",
+      "url": "https://educa.ibge.gov.br/jovens/materias-especiais/23113-a-educacao-no-brasil-entre-metas-e-desigualdades.html",
+      "accessNote": "Valor nacional extraído do texto indexado do IBGE Educa. Data exata de publicação não confirmada.",
+      "limitation": "Taxa de analfabetismo das pessoas de 15 anos ou mais; não é medida de analfabetismo funcional. Há divulgações posteriores ao recorte de 2024."
+    },
+    {
+      "id": "IBGE-PIB-2024",
+      "title": "IBGE — PIB de 2024, divulgação de 7 de março de 2025",
+      "publisher": "IBGE",
+      "publishedAt": "2025-03-07",
+      "accessedAt": "2026-09-07",
+      "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/42774-pib-cresce-3-4-em-2024-e-fecha-o-ano-em-r-11-7-trilhoes",
+      "accessNote": "Extração do texto indexado da divulgação oficial.",
+      "limitation": "Variação real anual do PIB frente a 2023, na edição de março de 2025. Contas nacionais podem sofrer revisões."
+    }
+  ],
+  "series": [
+    {
+      "id": "NB-IND-SAU-001",
+      "area": "Saúde",
+      "label": "Expectativa de vida ao nascer",
+      "unit": "anos",
+      "population": "Brasil, ambos os sexos",
+      "definition": "Anos esperados de vida ao nascer segundo a tábua de mortalidade do período; não é previsão individual.",
+      "sourceId": "IBGE-TABUAS-2024",
+      "observations": [
+        [
+          2019,
+          76.2
+        ],
+        [
+          2020,
+          74.8
+        ],
+        [
+          2021,
+          72.8
+        ],
+        [
+          2022,
+          75.4
+        ],
+        [
+          2023,
+          76.4
+        ],
+        [
+          2024,
+          76.6
+        ]
+      ]
+    },
+    {
+      "id": "NB-IND-SAU-002",
+      "area": "Saúde",
+      "label": "Mortalidade infantil",
+      "unit": "por mil nascidos vivos",
+      "population": "Brasil, menores de 1 ano, ambos os sexos",
+      "definition": "Taxa de mortalidade antes de completar um ano de idade, por mil nascidos vivos, na tábua publicada.",
+      "sourceId": "IBGE-TABUAS-2024",
+      "observations": [
+        [
+          2019,
+          12.1
+        ],
+        [
+          2020,
+          11.4
+        ],
+        [
+          2021,
+          12.2
+        ],
+        [
+          2022,
+          12.4
+        ],
+        [
+          2023,
+          12.5
+        ],
+        [
+          2024,
+          12.3
+        ]
+      ]
+    },
+    {
+      "id": "NB-IND-EDU-001",
+      "area": "Educação",
+      "label": "Analfabetismo — 15 anos ou mais",
+      "unit": "%",
+      "population": "Brasil, pessoas com 15 anos ou mais",
+      "definition": "Percentual de pessoas analfabetas no grupo etário; não é medida de aprendizagem de todas as crianças.",
+      "sourceId": "IBGE-EDU-2024",
+      "observations": [
+        [
+          2024,
+          5.3
+        ]
+      ]
+    },
+    {
+      "id": "NB-IND-ECO-001",
+      "area": "Economia",
+      "label": "Crescimento real do PIB",
+      "unit": "% em relação ao ano anterior",
+      "population": "Economia brasileira",
+      "definition": "Variação em volume do Produto Interno Bruto de 2024 frente a 2023, sem confundir com nível nominal ou renda individual.",
+      "sourceId": "IBGE-PIB-2024",
+      "observations": [
+        [
+          2024,
+          3.4
+        ]
+      ]
+    }
+  ]
+}

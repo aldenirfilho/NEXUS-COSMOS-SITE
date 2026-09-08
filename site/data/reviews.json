@@ -1,0 +1,105 @@
+{
+  "version": "3.0.0",
+  "reviewedAt": "2026-09-07",
+  "scope": "Busca dirigida e análise preliminar de resumos publicados; não é revisão sistemática nem avaliação independente. N2 não significa eficácia comprovada ou aprovação para implementação.",
+  "reviews": [
+    {
+      "id": "NB-SAU-003",
+      "study": "HOPE 4 — Schwalm et al., Lancet, 2019",
+      "doi": "10.1016/S0140-6736(19)31949-X",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31488369/",
+      "design": "Ensaio randomizado por conglomerados na Colômbia e na Malásia.",
+      "finding": "A intervenção comunitária multifatorial melhorou o risco cardiovascular estimado em 12 meses.",
+      "limitation": "O desfecho principal foi risco estimado, não redução observada de mortalidade ou de eventos em longo prazo. A transferência para o Brasil exige avaliação local.",
+      "proposal": "Estudar um piloto de acompanhamento longitudinal, com equipes habilitadas, acesso ao cuidado e avaliação de equidade.",
+      "metrics": [
+        "Continuidade do acompanhamento",
+        "Controle dos fatores de risco",
+        "Eventos clínicos e equidade de acesso"
+      ],
+      "risk": "Sobrecarga das equipes e exclusão de pessoas com menor acesso aos serviços.",
+      "cost": null,
+      "reviewer": null,
+      "nextGate": "Revisão independente do texto integral e análise de viabilidade no SUS."
+    },
+    {
+      "id": "NB-SAU-005",
+      "study": "CHECKLIST-ICU — Cavalcanti et al., JAMA, 2016",
+      "doi": "10.1001/jama.2016.3463",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27115264/",
+      "design": "Ensaio randomizado por conglomerados em 118 UTIs brasileiras; 6.761 pacientes na fase randomizada.",
+      "finding": "A intervenção com checklists, metas e lembretes não reduziu significativamente a mortalidade hospitalar; houve melhorias em alguns processos exploratórios.",
+      "limitation": "Melhoria de processos não equivale a benefício de mortalidade. Os desfechos secundários não tiveram ajuste para comparações múltiplas.",
+      "proposal": "Avaliar segurança assistencial com indicadores de processo, resultados clínicos e carga de trabalho, sem prometer que um checklist isolado salva vidas.",
+      "metrics": [
+        "Adesão a processos seguros",
+        "Eventos adversos",
+        "Resultados ajustados por gravidade",
+        "Carga de trabalho"
+      ],
+      "risk": "Burocratização sem benefício e falsa sensação de segurança.",
+      "cost": null,
+      "reviewer": null,
+      "nextGate": "Revisão independente e desenho de avaliação contextualizada."
+    },
+    {
+      "id": "NB-EDU-006",
+      "study": "Remedying Education — Banerjee et al., Quarterly Journal of Economics, 2007",
+      "doi": "10.1162/qjec.122.3.1235",
+      "url": "https://www.nber.org/papers/w11904",
+      "design": "Experimentos randomizados de recuperação de aprendizagem na Índia.",
+      "finding": "O apoio pedagógico direcionado melhorou o desempenho escolar no contexto estudado.",
+      "limitation": "O contexto não é brasileiro e a persistência dos ganhos exige atenção. Consultados os resumos da publicação e de seu documento de trabalho; os resultados não são estimativas de impacto no Brasil.",
+      "proposal": "Testar recuperação por nível de aprendizagem, com avaliação diagnóstica, apoio aos professores e acompanhamento da permanência dos ganhos.",
+      "metrics": [
+        "Aprendizagem em instrumentos definidos previamente",
+        "Frequência",
+        "Persistência dos resultados",
+        "Custo por aluno"
+      ],
+      "risk": "Estigmatização de alunos e substituição indevida do ensino regular.",
+      "cost": null,
+      "reviewer": null,
+      "nextGate": "Revisão pedagógica independente, orçamento e protocolo de proteção de estudantes."
+    },
+    {
+      "id": "NB-TRA-002",
+      "study": "Monitoring Corruption — Olken, Journal of Political Economy, 2007",
+      "doi": "10.1086/517935",
+      "url": "https://www.nber.org/papers/w11753",
+      "design": "Experimento randomizado de auditorias em projetos de estradas de vilas na Indonésia.",
+      "finding": "Maior probabilidade de auditoria reduziu discrepâncias de gastos no contexto estudado.",
+      "limitation": "O estudo não demonstra que um painel eletrônico, sozinho, reduza corrupção. Discrepância contábil não é condenação criminal e a validade externa é limitada.",
+      "proposal": "Conectar contratos, aditivos, entregas e auditorias institucionais, com revisão humana e direito de correção.",
+      "metrics": [
+        "Completude documental",
+        "Rastreabilidade de aditivos",
+        "Tempo de resposta a auditorias"
+      ],
+      "risk": "Acusações indevidas e exposição de dados pessoais.",
+      "cost": null,
+      "reviewer": null,
+      "nextGate": "Revisão jurídica e metodológica; definição das bases públicas autorizadas."
+    },
+    {
+      "id": "NB-AMB-001",
+      "study": "Saneamento em Salvador — Barreto et al., Lancet, 2007",
+      "doi": "10.1016/S0140-6736(07)61638-9",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17993362/",
+      "design": "Comparação de duas coortes antes e depois de um programa de saneamento em Salvador.",
+      "finding": "O estudo encontrou redução ajustada de 22% na prevalência de diarreia infantil após o programa.",
+      "limitation": "O desenho é observacional, sujeito a fatores concomitantes. O percentual não deve ser aplicado automaticamente a outras cidades ou projetos.",
+      "proposal": "Priorizar diagnóstico territorial, ligações efetivas, tratamento de esgoto e avaliação sanitária com indicadores agregados.",
+      "metrics": [
+        "Domicílios efetivamente conectados",
+        "Tratamento de esgoto",
+        "Indicadores sanitários agregados",
+        "Equidade territorial"
+      ],
+      "risk": "Obras sem ligação domiciliar efetiva e deslocamento de custos para famílias vulneráveis.",
+      "cost": null,
+      "reviewer": null,
+      "nextGate": "Revisão técnica de engenharia, saúde pública e viabilidade financeira."
+    }
+  ]
+}

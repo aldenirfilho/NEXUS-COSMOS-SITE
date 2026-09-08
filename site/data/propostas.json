@@ -1,0 +1,348 @@
+{
+  "schemaVersion": "3.0",
+  "project": "Nexus Brasil",
+  "updatedAt": "2026-09-07",
+  "method": "Problema → Evidência → Solução → Custo → Benefícios → Riscos → Métricas → Fontes",
+  "maturityScale": {
+    "N0": "hipótese",
+    "N1": "problema/proposta preliminar identificada",
+    "N2": "evidência analisada",
+    "N3": "proposta estruturada",
+    "N4": "revisão técnica",
+    "N5": "projeto piloto",
+    "N6": "impacto mensurado"
+  },
+  "maturityNote": "N2 registra análise preliminar de fonte; não equivale a eficácia comprovada, revisão sistemática, validação independente ou autorização para implementar.",
+  "proposals": [
+    {
+      "id": "NB-SAU-001",
+      "area": "Saúde",
+      "title": "Prontuário nacional interoperável",
+      "summary": "Estudar integração segura e autorizada de informações clínicas entre serviços de saúde.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    },
+    {
+      "id": "NB-SAU-002",
+      "area": "Saúde",
+      "title": "Rede nacional de telemedicina",
+      "summary": "Ampliar acesso especializado em regiões com menor disponibilidade assistencial.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    },
+    {
+      "id": "NB-SAU-003",
+      "area": "Saúde",
+      "title": "Prevenção cardiovascular",
+      "summary": "Estruturar estratégia de detecção e controle de fatores de risco cardiovasculares.",
+      "maturity": "N2",
+      "status": "análise documental preliminar; revisão independente pendente",
+      "evidenceId": "NB-SAU-003",
+      "reviewedAt": "2026-09-07"
+    },
+    {
+      "id": "NB-SAU-004",
+      "area": "Saúde",
+      "title": "Rede integrada de terapia intensiva",
+      "summary": "Estudar interoperabilidade de disponibilidade, indicadores e resultados de UTI.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    },
+    {
+      "id": "NB-SAU-005",
+      "area": "Saúde",
+      "title": "Segurança do paciente",
+      "summary": "Fortalecer prevenção de infecções, eventos adversos e falhas assistenciais.",
+      "maturity": "N2",
+      "status": "análise documental preliminar; revisão independente pendente",
+      "evidenceId": "NB-SAU-005",
+      "reviewedAt": "2026-09-07"
+    },
+    {
+      "id": "NB-SAU-006",
+      "area": "Saúde",
+      "title": "Avaliação de tecnologias em saúde",
+      "summary": "Aprimorar análise de benefício clínico, custo, equidade e impacto de tecnologias.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    },
+    {
+      "id": "NB-EDU-001",
+      "area": "Educação",
+      "title": "Alfabetização plena",
+      "summary": "Priorizar alfabetização sólida nos primeiros anos escolares com métricas transparentes.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    },
+    {
+      "id": "NB-EDU-002",
+      "area": "Educação",
+      "title": "Lógica e pensamento crítico",
+      "summary": "Desenvolver raciocínio crítico, argumentação e avaliação de evidências no currículo.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    },
+    {
+      "id": "NB-EDU-003",
+      "area": "Educação",
+      "title": "Ciência experimental nas escolas",
+      "summary": "Expandir aprendizagem prática de ciências com experimentação segura e investigação.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    },
+    {
+      "id": "NB-EDU-004",
+      "area": "Educação",
+      "title": "Educação financeira básica",
+      "summary": "Ensinar orçamento, crédito, juros, fraude, consumo e planejamento financeiro.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    },
+    {
+      "id": "NB-EDU-005",
+      "area": "Educação",
+      "title": "Formação tecnológica",
+      "summary": "Ampliar competências digitais, programação e compreensão de inteligência artificial.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    },
+    {
+      "id": "NB-EDU-006",
+      "area": "Educação",
+      "title": "Recuperação de aprendizagem",
+      "summary": "Criar mecanismos mensuráveis de identificação e recuperação de déficits educacionais.",
+      "maturity": "N2",
+      "status": "análise documental preliminar; revisão independente pendente",
+      "evidenceId": "NB-EDU-006",
+      "reviewedAt": "2026-09-07"
+    },
+    {
+      "id": "NB-TEC-001",
+      "area": "Ciência & IA",
+      "title": "Estratégia nacional de inteligência artificial",
+      "summary": "Estudar capacidades, infraestrutura, governança, segurança e benefícios públicos de IA.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    },
+    {
+      "id": "NB-TEC-002",
+      "area": "Ciência & IA",
+      "title": "Centros de supercomputação",
+      "summary": "Avaliar uma rede brasileira de computação avançada para ciência e inovação.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    },
+    {
+      "id": "NB-TEC-003",
+      "area": "Ciência & IA",
+      "title": "Pesquisa aplicada",
+      "summary": "Fortalecer conexão entre universidades, sociedade, serviços públicos e setor produtivo.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    },
+    {
+      "id": "NB-TEC-004",
+      "area": "Ciência & IA",
+      "title": "Retenção e retorno de pesquisadores",
+      "summary": "Estudar incentivos para atrair, manter e reconectar talentos científicos brasileiros.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    },
+    {
+      "id": "NB-TEC-005",
+      "area": "Ciência & IA",
+      "title": "Dados científicos interoperáveis",
+      "summary": "Promover dados de pesquisa reutilizáveis, documentados e abertos quando juridicamente possível.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    },
+    {
+      "id": "NB-TEC-006",
+      "area": "Ciência & IA",
+      "title": "Governança e segurança de IA",
+      "summary": "Desenvolver princípios para uso responsável, auditável e seguro de inteligência artificial.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    },
+    {
+      "id": "NB-ECO-001",
+      "area": "Economia",
+      "title": "Simplificação para pequenos negócios",
+      "summary": "Estudar redução de custos regulatórios preservando direitos, concorrência e segurança.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    },
+    {
+      "id": "NB-ECO-002",
+      "area": "Economia",
+      "title": "Digitalização de serviços públicos",
+      "summary": "Ampliar serviços digitais simples, interoperáveis, acessíveis e auditáveis.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    },
+    {
+      "id": "NB-ECO-003",
+      "area": "Economia",
+      "title": "Indústria de alta tecnologia",
+      "summary": "Analisar políticas para aumentar densidade tecnológica e capacidade produtiva nacional.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    },
+    {
+      "id": "NB-ECO-004",
+      "area": "Economia",
+      "title": "Formação profissional regional",
+      "summary": "Aproximar formação técnica das demandas e oportunidades econômicas regionais.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    },
+    {
+      "id": "NB-ECO-005",
+      "area": "Economia",
+      "title": "Produtividade das pequenas empresas",
+      "summary": "Estudar difusão de tecnologia, gestão, crédito responsável e capacitação.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    },
+    {
+      "id": "NB-ECO-006",
+      "area": "Economia",
+      "title": "Inovação e exportação",
+      "summary": "Analisar mecanismos para ampliar inovação, competitividade e inserção internacional.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    },
+    {
+      "id": "NB-TRA-001",
+      "area": "Transparência",
+      "title": "Painel de gastos públicos",
+      "summary": "Organizar dados de despesas públicas em formatos compreensíveis e auditáveis.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    },
+    {
+      "id": "NB-TRA-002",
+      "area": "Transparência",
+      "title": "Rastreabilidade de contratos públicos",
+      "summary": "Estudar modelos para facilitar auditoria de grandes contratos e suas alterações.",
+      "maturity": "N2",
+      "status": "análise documental preliminar; revisão independente pendente",
+      "evidenceId": "NB-TRA-002",
+      "reviewedAt": "2026-09-07"
+    },
+    {
+      "id": "NB-TRA-003",
+      "area": "Transparência",
+      "title": "Conflitos de interesse",
+      "summary": "Promover padrões claros de declaração, publicidade e gestão de conflitos relevantes.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    },
+    {
+      "id": "NB-TRA-004",
+      "area": "Transparência",
+      "title": "Dados públicos abertos",
+      "summary": "Incentivar dados documentados, pesquisáveis, interoperáveis e reutilizáveis.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    },
+    {
+      "id": "NB-TRA-005",
+      "area": "Transparência",
+      "title": "Avaliação de impacto de políticas públicas",
+      "summary": "Defender métricas, avaliação independente e revisão de programas quando necessário.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    },
+    {
+      "id": "NB-DHU-001",
+      "area": "Segurança & Direitos Humanos",
+      "title": "Inteligência contra tráfico de pessoas",
+      "summary": "Estudar integração legal de informação, investigação financeira e cooperação institucional.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    },
+    {
+      "id": "NB-DHU-002",
+      "area": "Segurança & Direitos Humanos",
+      "title": "Rede de atendimento a vítimas de exploração",
+      "summary": "Fortalecer proteção, acolhimento, saúde, assistência e encaminhamento jurídico de vítimas.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    },
+    {
+      "id": "NB-DHU-003",
+      "area": "Segurança & Direitos Humanos",
+      "title": "Investigação financeira do crime organizado",
+      "summary": "Aprimorar capacidades institucionais legais para seguir fluxos financeiros ilícitos.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    },
+    {
+      "id": "NB-DHU-004",
+      "area": "Segurança & Direitos Humanos",
+      "title": "Cooperação contra exploração infantil online",
+      "summary": "Apoiar prevenção, denúncia, proteção de vítimas e cooperação com autoridades competentes.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    },
+    {
+      "id": "NB-DHU-005",
+      "area": "Segurança & Direitos Humanos",
+      "title": "Prevenção da violência baseada em evidências",
+      "summary": "Comparar intervenções preventivas por impacto, custo, direitos e contexto local.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    },
+    {
+      "id": "NB-DHU-006",
+      "area": "Segurança & Direitos Humanos",
+      "title": "Pesquisa anonimizada de padrões criminais",
+      "summary": "Estudar bases anonimizadas e salvaguardas para pesquisa legítima de prevenção criminal.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    },
+    {
+      "id": "NB-AMB-001",
+      "area": "Meio ambiente & cidades",
+      "title": "Universalização do saneamento",
+      "summary": "Acompanhar expansão de água, esgoto e tratamento com foco em impacto sanitário.",
+      "maturity": "N2",
+      "status": "análise documental preliminar; revisão independente pendente",
+      "evidenceId": "NB-AMB-001",
+      "reviewedAt": "2026-09-07"
+    },
+    {
+      "id": "NB-AMB-002",
+      "area": "Meio ambiente & cidades",
+      "title": "Monitoramento de desmatamento e queimadas",
+      "summary": "Aprimorar uso de tecnologia e dados para prevenção, fiscalização legal e resposta.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    },
+    {
+      "id": "NB-AMB-003",
+      "area": "Meio ambiente & cidades",
+      "title": "Segurança hídrica",
+      "summary": "Planejar disponibilidade, qualidade, armazenamento e resiliência dos sistemas de água.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    },
+    {
+      "id": "NB-AMB-004",
+      "area": "Meio ambiente & cidades",
+      "title": "Resiliência climática urbana",
+      "summary": "Preparar cidades para calor, chuvas intensas, secas e outros eventos extremos.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    },
+    {
+      "id": "NB-AMB-005",
+      "area": "Meio ambiente & cidades",
+      "title": "Energia limpa e armazenamento",
+      "summary": "Estudar expansão tecnológica de fontes de baixo carbono, redes e armazenamento.",
+      "maturity": "N1",
+      "status": "conceito inicial"
+    }
+  ]
+}
