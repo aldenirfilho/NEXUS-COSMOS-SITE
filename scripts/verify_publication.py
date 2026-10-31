@@ -52,7 +52,7 @@ def verify(base_url, expected):
     if ('<base href="' + base + '">').encode() not in body:
         raise ValueError('404 recovery links must use the project base URL')
     return {'publicUrl': base, 'sourceCommit': expected['sourceCommit'], 'version': expected['version'],
-            'httpVerified': True, 'verifiedFileHashes': checked, 'htmlPages': 12,
+            'httpVerified': True, 'verifiedFileHashes': checked, 'htmlPages': sum(name.endswith('.html') for name in expected['fileHashes']),
             'custom404Verified': True, 'buildControlFilesNotServed': ['.nojekyll'],
             'verifiedAt': datetime.now(timezone.utc).isoformat()}
 

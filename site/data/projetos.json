@@ -1,0 +1,95 @@
+{
+  "version": "1.0",
+  "editorialDate": "2026-10-31",
+  "nature": "Propostas de desenho; nenhum piloto implementado, financiamento confirmado ou resultado medido.",
+  "projects": [
+    {
+      "id": "cuidado-continuo",
+      "name": "Cuidado contínuo",
+      "area": "Saúde",
+      "proposalIds": [
+        "NB-SAU-005"
+      ],
+      "tagline": "Uma passagem de cuidado mais compreensível.",
+      "problem": "Como tornar a comunicação entre etapas do cuidado mais clara para equipes e pessoas atendidas?",
+      "hypothesis": "Uma rotina de comunicação revisada com a equipe pode tornar responsabilidades e orientações mais compreensíveis. Essa hipótese ainda precisa ser avaliada.",
+      "scope": "Desenhar um fluxo com um serviço voluntário, começando por simulações e documentos sintéticos. Não usar dados de pacientes nesta fase.",
+      "firstStep": "Ouvir profissionais sobre um único ponto de transição e mapear onde a informação se perde.",
+      "steps": [
+        "Mapear o fluxo e identificar responsáveis.",
+        "Criar um modelo de comunicação com linguagem simples.",
+        "Testar a compreensão em simulação e revisar com a equipe."
+      ],
+      "metrics": [
+        "Proporção de campos essenciais preenchidos em cenários sintéticos.",
+        "Tempo necessário para completar e compreender o modelo.",
+        "Problemas de compreensão relatados durante a simulação."
+      ],
+      "resources": "Tempo protegido de profissionais, facilitação e revisão técnica. Custo a estimar depois da definição do escopo.",
+      "risk": "Aumentar burocracia ou induzir interpretação clínica inadequada. A equipe assistencial deve validar qualquer uso em serviço.",
+      "decision": "Avançar apenas após revisão técnica, concordância do serviço e definição de critérios de segurança e mensuração.",
+      "owner": null,
+      "budget": null,
+      "status": "Desenho para discussão"
+    },
+    {
+      "id": "aprender-de-novo",
+      "name": "Aprender de novo",
+      "area": "Educação",
+      "proposalIds": [
+        "NB-EDU-006"
+      ],
+      "tagline": "Um recorte pequeno. Uma aprendizagem observável.",
+      "problem": "Como identificar uma dificuldade específica de aprendizagem e acompanhar uma intervenção educacional adequada ao contexto?",
+      "hypothesis": "Um ciclo curto com objetivos claros, prática orientada e revisão pode ajudar a testar uma estratégia de recuperação. Os resultados dependerão de avaliação.",
+      "scope": "Planejar com educadores uma habilidade delimitada e uma forma de avaliação apropriada. Nenhum estudante foi recrutado.",
+      "firstStep": "Escolher com educadores uma habilidade e uma pergunta que possam ser avaliadas com instrumentos adequados.",
+      "steps": [
+        "Definir habilidade, público e critério de acompanhamento.",
+        "Desenhar atividades e prever adaptações de acessibilidade.",
+        "Revisar o plano com educadores antes de qualquer aplicação."
+      ],
+      "metrics": [
+        "Participação e conclusão das atividades previstas.",
+        "Mudança na habilidade definida, com instrumento e período pré-especificados.",
+        "Carga de trabalho e aceitabilidade para estudantes e educadores."
+      ],
+      "resources": "Tempo de educadores, materiais acessíveis e apoio à avaliação. Financiamento e custo ainda não definidos.",
+      "risk": "Rotular estudantes, expor informações pessoais ou confundir mudança observada com efeito causal. Prever proteção e revisão metodológica.",
+      "decision": "Aplicar somente após adesão institucional, salvaguardas, avaliação ética quando cabível e plano de análise definido.",
+      "owner": null,
+      "budget": null,
+      "status": "Desenho para discussão"
+    },
+    {
+      "id": "orcamento-legivel",
+      "name": "Orçamento legível",
+      "area": "Transparência",
+      "proposalIds": [
+        "NB-TRA-001",
+        "NB-TRA-002"
+      ],
+      "tagline": "Dados públicos que as pessoas conseguem compreender.",
+      "problem": "Como ajudar uma pessoa a acompanhar uma despesa pública sem perder o vínculo com o documento original?",
+      "hypothesis": "Uma ficha que explique objeto, período, valores e fonte pode tornar a informação mais compreensível. O efeito deve ser testado com leitores.",
+      "scope": "Escolher uma categoria de despesa e um período em fonte oficial. O protótipo inicial utiliza estrutura demonstrativa, sem atribuir irregularidades.",
+      "firstStep": "Selecionar uma fonte oficial e documentar o significado de cada campo antes de organizar os valores.",
+      "steps": [
+        "Definir a fonte, o período e os limites de comparação.",
+        "Conferir os registros e documentar as transformações.",
+        "Testar a compreensão da ficha e publicar correções quando necessário."
+      ],
+      "metrics": [
+        "Registros com fonte original e data de referência acessíveis.",
+        "Campos conferidos e divergências documentadas.",
+        "Compreensão de perguntas simples sobre a ficha por leitores voluntários."
+      ],
+      "resources": "Curadoria, checagem e desenvolvimento de apresentação. Orçamento a estimar após amostra e escopo definidos.",
+      "risk": "Somar valores de naturezas diferentes, omitir revisões ou sugerir irregularidade sem fundamento. Exigir contexto e revisão humana.",
+      "decision": "Publicar um recorte somente depois da conferência das fontes, das unidades e das limitações, com procedimento de correção.",
+      "owner": null,
+      "budget": null,
+      "status": "Desenho para discussão"
+    }
+  ]
+}

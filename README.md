@@ -1,59 +1,63 @@
-# Nexus Brasil · site público
+# 360 X Brasil · Plano D
 
-**Ideias para o Brasil. Evidências para avançar.**
+**Ideias conectadas. Futuro em construção.**
 
-[Acessar o portal](https://aldenirfilho.github.io/NEXUS-COSMOS-SITE/) · [Propostas](https://aldenirfilho.github.io/NEXUS-COSMOS-SITE/propostas.html) · [Método](https://aldenirfilho.github.io/NEXUS-COSMOS-SITE/metodologia.html)
+[Abrir o portal](https://aldenirfilho.github.io/NEXUS-COSMOS-SITE/) · [Explorar ideias](https://aldenirfilho.github.io/NEXUS-COSMOS-SITE/propostas.html) · [Desenvolver uma contribuição](https://aldenirfilho.github.io/NEXUS-COSMOS-SITE/participar.html)
 
-O Nexus Brasil é um laboratório cívico em construção. Organiza problemas públicos, fontes e propostas para discussão responsável. É independente, apartidário e não eleitoral.
+360 X e Plano D são nomes da mesma iniciativa cívica, anteriormente chamada NEXUS. O projeto conecta pessoas, conhecimento e método para desenvolver propostas compreensíveis, testáveis e abertas à revisão. É independente, apartidário e não eleitoral.
 
-## O que você encontra
+## Comece por uma pergunta
 
-| Conteúdo | Como utilizar |
+| Quero… | Onde encontrar |
 |---|---|
-| 40 propostas em sete áreas | Pesquise por tema e filtre pelo estágio de estudo |
-| Cinco análises documentais preliminares | Leia resultado, limitações e próxima etapa de cada proposta |
-| 14 observações nacionais históricas | Consulte unidades, datas e fontes; baixe CSV e JSON |
-| Manifesto, método e transparência | Entenda compromissos, regras e responsabilidades ainda em formação |
+| Entender o propósito | [Manifesto](https://aldenirfilho.github.io/NEXUS-COSMOS-SITE/manifesto.html) |
+| Explorar um tema | [40 ideias em sete áreas](https://aldenirfilho.github.io/NEXUS-COSMOS-SITE/propostas.html) |
+| Ver como uma ideia pode avançar | [Três desenhos de projeto](https://aldenirfilho.github.io/NEXUS-COSMOS-SITE/projetos.html) |
+| Conferir fontes e limites | [Evidências](https://aldenirfilho.github.io/NEXUS-COSMOS-SITE/evidencias.html) e [observatório](https://aldenirfilho.github.io/NEXUS-COSMOS-SITE/observatorio.html) |
+| Contribuir | [Oficina de ideias](https://aldenirfilho.github.io/NEXUS-COSMOS-SITE/participar.html#oficina) |
 
-**Ideia não é política implementada.** N1 significa ideia estruturada; N2 indica análise documental preliminar, sem revisão científica independente. O observatório apresenta um recorte histórico, sem atualização em tempo real.
+## Da ideia a um projeto
 
-## Como o projeto funciona
+1. **Compreender:** delimitar o problema e o contexto.
+2. **Fundamentar:** explicitar fontes, alternativas e incertezas.
+3. **Desenhar:** definir um recorte, recursos, riscos e responsáveis.
+4. **Reavaliar:** medir o que foi definido e decidir se vale continuar.
 
-Problema → evidência → proposta → custo → riscos → métricas → revisão.
+Três desenhos ilustram o método: **Cuidado contínuo**, **Aprender de novo** e **Orçamento legível**. São propostas editoriais em discussão; não representam pilotos executados, financiamento confirmado ou resultados medidos. Cada plano apresenta hipótese, etapas, indicadores propostos, recursos e condições para avançar.
 
-A intenção é tornar as escolhas compreensíveis e revisáveis antes de propor aplicações reais. Financiamento, responsáveis e benefícios não comprovados devem permanecer identificados como pendentes.
+## O que funciona na versão 4.0
 
-## Este repositório
+- 14 páginas com navegação responsiva e conteúdo disponível sem JavaScript.
+- Catálogo com pesquisa sem distinção de acentos, filtros por área e estágio e links para cada ideia.
+- Oficina local: escolha um projeto ou ideia, adapte os campos, revise, copie ou baixe o rascunho em Markdown.
+- Cinco análises documentais preliminares e 14 observações nacionais históricas, com fontes, unidades e datas preservadas.
+- Metodologia, governança proposta, privacidade, termos e histórico de versões.
 
-Esta é a **distribuição pública gerada** do portal mantido no NEXUS-COSMOS. O acervo privado permanece separado. O portal NEXUS-BRASIL em outro repositório possui ciclo de manutenção próprio.
+**O que ainda precisa de trabalho:** revisão científica e jurídica independente, responsáveis institucionais, orçamento, canal de direitos e avaliação dos projetos. N1 é uma ideia inicial; N2 é uma análise preliminar de fonte, não uma autorização para implementar.
+
+## Privacidade da oficina
+
+Os campos ficam somente na memória da aba. Não há cadastro, envio automático ou armazenamento persistente. Copiar e baixar são ações do visitante. Abrir uma issue no GitHub não transmite o rascunho; revise e compartilhe manualmente apenas informações públicas. A hospedagem pode manter logs técnicos.
+
+## Como este repositório funciona
+
+Esta é uma **distribuição pública gerada**. A fonte de manutenção permanece no NEXUS-COSMOS privado, separada de seu núcleo de conhecimento. Os nomes do repositório e as URLs foram preservados para manter compatibilidade.
 
 ```text
-site/                       12 páginas e arquivos públicos compilados
-scripts/verify_publication.py verificação HTTP e da versão publicada
-.github/workflows/pages.yml   publicação exclusiva da pasta site/
-CONTRIBUTING.md               como relatar um problema
+site/                         páginas e arquivos públicos compilados
+scripts/verify_publication.py  verificação do conteúdo publicado
+.github/workflows/pages.yml   deploy exclusivo da pasta site/
+CONTRIBUTING.md                orientação para contribuições
 ```
 
-Não edite o HTML compilado como fonte principal. As correções devem ser aplicadas à fonte mantida pelo responsável e gerar nova distribuição. `site/build.json` registra a versão, o commit de origem e os hashes de todos os arquivos publicados.
-
-Para consultar localmente, com Python 3.10 ou superior:
+Para abrir localmente, com Python 3.10+:
 
 ```sh
 python3 -B -m http.server 8080 --directory site
 ```
 
-Abra `http://localhost:8080/`. Os caminhos de recuperação da página 404 são configurados para a hospedagem pública.
+Abra `http://localhost:8080/`. Para corrigir o produto, altere a fonte mantida pelo responsável e gere nova distribuição. Evite tratar o HTML compilado como uma segunda fonte editável.
 
-## Acessibilidade e privacidade
+`site/build.json` registra versão, commit de origem e hashes. Cada deploy só é aprovado depois da conferência por HTTP do conteúdo esperado e da página 404. O marcador vazio `.nojekyll` é conferido no pacote, pois não é uma rota servida pelo Pages.
 
-O conteúdo permanece disponível sem JavaScript. Os filtros funcionam no navegador; há navegação por teclado, foco visível, rótulos nos controles e adaptação para telas pequenas. Melhorias não equivalem a uma certificação de acessibilidade.
-
-O código não possui cadastro, formulários, cookies ou rastreamento. A infraestrutura de hospedagem pode manter logs técnicos. Não publique dados pessoais ou clínicos em issues.
-
-## Próximas etapas
-
-1. Revisão científica e jurídica independente.
-2. Formalização de responsáveis e canal institucional de contato.
-3. Atualização documentada dos dados e desenvolvimento gradual das propostas.
-
-[Histórico de versões](https://aldenirfilho.github.io/NEXUS-COSMOS-SITE/versoes.html) · [Privacidade](https://aldenirfilho.github.io/NEXUS-COSMOS-SITE/privacidade.html) · [Termos](https://aldenirfilho.github.io/NEXUS-COSMOS-SITE/termos.html)
+A atualização visual de 31/10/2026 **não representa nova coleta de indicadores ou revisão científica**. As datas históricas permanecem visíveis. Testes técnicos não equivalem a uma certificação de acessibilidade.

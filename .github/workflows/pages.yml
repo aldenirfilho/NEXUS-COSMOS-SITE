@@ -1,4 +1,4 @@
-name: Publish Nexus Brasil
+name: Publish 360 X Brasil
 on:
   push:
     branches: [main]

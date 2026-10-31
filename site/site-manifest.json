@@ -1,7 +1,7 @@
 {
-  "name": "Nexus Brasil",
+  "name": "360 X Brasil",
   "slug": "nexus-brasil",
-  "version": "3.1.0",
+  "version": "4.0.0",
   "status": "release-candidate",
   "type": "civic-project-site",
   "political_party": false,
@@ -53,12 +53,15 @@
     "privacidade.html",
     "termos.html",
     "metodologia.html",
-    "versoes.html"
+    "versoes.html",
+    "projetos.html",
+    "participar.html"
   ],
   "structured_data": [
     "data/propostas.json",
     "data/reviews.json",
-    "data/indicadores.json"
+    "data/indicadores.json",
+    "data/projetos.json"
   ],
   "runtime_dependencies": [],
   "analytics": false,
@@ -75,12 +78,19 @@
   },
   "canonical_repository": "aldenirfilho/NEXUS-COSMOS",
   "created_at": "2026-09-07",
-  "updated_at": "2026-09-08",
+  "updated_at": "2026-10-31",
   "locale": "pt-BR",
   "public_url": "https://aldenirfilho.github.io/NEXUS-COSMOS-SITE",
   "custom_domain": null,
   "independent_scientific_review": false,
   "legal_review": false,
+  "alias": "Plano D",
+  "former_name": "Nexus Brasil",
+  "local_workshop": {
+    "persistent_storage": false,
+    "automatic_submission": false,
+    "export": "markdown"
+  },
   "public_url_verified_by_builder": false,
-  "generated_from_commit": "24326aa721766098f73c322de4f6131c87c97a9c"
+  "generated_from_commit": "cc9332d18f3d42345115dec82915b1c51c0db589"
 }
