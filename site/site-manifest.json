@@ -1,7 +1,7 @@
 {
   "name": "360 X Brasil",
   "slug": "nexus-brasil",
-  "version": "4.0.0",
+  "version": "4.1.0",
   "status": "release-candidate",
   "type": "civic-project-site",
   "political_party": false,
@@ -55,13 +55,15 @@
     "metodologia.html",
     "versoes.html",
     "projetos.html",
-    "participar.html"
+    "participar.html",
+    "cuidado-continuo.html"
   ],
   "structured_data": [
     "data/propostas.json",
     "data/reviews.json",
     "data/indicadores.json",
-    "data/projetos.json"
+    "data/projetos.json",
+    "data/cuidado-continuo.json"
   ],
   "runtime_dependencies": [],
   "analytics": false,
@@ -78,7 +80,7 @@
   },
   "canonical_repository": "aldenirfilho/NEXUS-COSMOS",
   "created_at": "2026-09-07",
-  "updated_at": "2026-10-31",
+  "updated_at": "2026-11-03",
   "locale": "pt-BR",
   "public_url": "https://aldenirfilho.github.io/NEXUS-COSMOS-SITE",
   "custom_domain": null,
@@ -91,6 +93,9 @@
     "automatic_submission": false,
     "export": "markdown"
   },
+  "public_materials": [
+    "materiais/cuidado-continuo-plano.md"
+  ],
   "public_url_verified_by_builder": false,
-  "generated_from_commit": "cc9332d18f3d42345115dec82915b1c51c0db589"
+  "generated_from_commit": "90a1838412c1d931c5739c3810af320b5ea65cfa"
 }

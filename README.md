@@ -25,15 +25,19 @@
 
 Três desenhos ilustram o método: **Cuidado contínuo**, **Aprender de novo** e **Orçamento legível**. São propostas editoriais em discussão; não representam pilotos executados, financiamento confirmado ou resultados medidos. Cada plano apresenta hipótese, etapas, indicadores propostos, recursos e condições para avançar.
 
-## O que funciona na versão 4.0
+## O que funciona na versão 4.1
 
-- 14 páginas com navegação responsiva e conteúdo disponível sem JavaScript.
+- 15 páginas com navegação responsiva e conteúdo disponível sem JavaScript.
 - Catálogo com pesquisa sem distinção de acentos, filtros por área e estágio e links para cada ideia.
 - Oficina local: escolha um projeto ou ideia, adapte os campos, revise, copie ou baixe o rascunho em Markdown.
 - Cinco análises documentais preliminares e 14 observações nacionais históricas, com fontes, unidades e datas preservadas.
 - Metodologia, governança proposta, privacidade, termos e histórico de versões.
 
 **O que ainda precisa de trabalho:** revisão científica e jurídica independente, responsáveis institucionais, orçamento, canal de direitos e avaliação dos projetos. N1 é uma ideia inicial; N2 é uma análise preliminar de fonte, não uma autorização para implementar.
+
+## Cuidado contínuo — plano para revisão
+
+[Revisar o plano UTI → enfermaria](https://aldenirfilho.github.io/NEXUS-COSMOS-SITE/cuidado-continuo.html). A minuta inclui oito semanas propostas, recursos, seis indicadores, regras de pausa e fontes. O arquivo editável é gerado da mesma fonte da página. Não representa autorização, recrutamento ou execução de piloto.
 
 ## Privacidade da oficina
 
